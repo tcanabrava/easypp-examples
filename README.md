@@ -15,7 +15,9 @@ its toolchain and library requirements.
 
 For cross-compilation, try the [Cortex-M ticker](embedded/arm/firmware-ticker)
 with GCC, [GBA tiles](embedded/arm/gba-tiles) with Clang and generated
-assets, or [ARM64 Linux](systems/qemu/qemu-cpp) with GCC or Zig.
+assets, [ARM64 Linux](systems/qemu/qemu-cpp) with GCC or Zig, or
+[MSVC checksum](packages/msvc/windows-checksum) with Clang and a Windows SDK
+unpacked by xwin.
 [Kernel dice](systems/linux/kernel-dice) combines a kernel module and a
 user-space client.
 
