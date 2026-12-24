@@ -70,6 +70,16 @@ included header selects the generator, so they need no build configuration.
 | [Sensor log](default/protobuf/sensor-log) | C messages with protobuf-c behind a plain C interface |
 | [Thermostat](networking/grpc/thermostat) | A gRPC server, a client and a test that connects them |
 
+## GLib and GStreamer
+
+The libraries in these projects share include folders. Easypp picks each one
+from the headers in use, without any build configuration.
+
+| Project | Demonstrates |
+| --- | --- |
+| [Text video](desktop/gstreamer/text-video) | A video frame from a GStreamer pipeline, printed as text |
+| [Bus counter](desktop/gio/bus-counter) | A D-Bus service, a client and a test that connects them |
+
 ## Library visibility
 
 The [visibility examples](default/visibility) show which headers, compiler
